@@ -6,6 +6,14 @@
 * [Telegram-бот](telegram-bot.md)
 * [💡 Исправить Ресурс Пак](resource-pack.md)
 
+## Вайп 11 декабря
+
+* [Что нового](vaip-11-dekabrya.md)
+* [Новые войны](vaip/novye-voyny.md)
+* [Строй города](vaip/stroi-goroda.md)
+* [Статусы городов](vaip/statusy-gorodov.md)
+* [Налоги](vaip/nalogi.md)
+
 ## Развлечение(кроме лекарств <a href="#fun" id="fun"></a>
 
 * [Алковарение BreweryX](fun/breweryx.md)
