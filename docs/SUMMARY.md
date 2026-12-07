@@ -14,6 +14,22 @@
 * [Статусы городов](vaip/statusy-gorodov.md)
 * [Налоги](vaip/nalogi.md)
 
+## 🏭 Индустрия
+
+* [Что такое Индустрия](industry/README.md)
+* [Энергия, нагрузка и аварии](industry/rabota-zavodov.md)
+* [Конвейеры и склад](industry/konveiery.md)
+* [Изучение и справочник](industry/izuchenie.md)
+* [Металлургия и сырьё](industry/metallurgiya.md)
+* [Нефть, химия и газы](industry/neft-i-himiya.md)
+* [Военные заводы](industry/voennye-zavody.md)
+* [Электростанции, склад и вентиляция](industry/energiya-i-sklad.md)
+* [Личные станки](industry/lichnye-stanki.md)
+* [Газы и цистерны](industry/gazy.md)
+* [Прочные блоки и вентиляция](industry/ukrepleniya.md)
+* [Инструменты](industry/instrumenty.md)
+* [Заводы на войне](industry/zahvat.md)
+
 ## Развлечение(кроме лекарств <a href="#fun" id="fun"></a>
 
 * [Алковарение BreweryX](fun/breweryx.md)
