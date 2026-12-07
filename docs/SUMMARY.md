@@ -14,6 +14,15 @@
 * [Статусы городов](vaip/statusy-gorodov.md)
 * [Налоги](vaip/nalogi.md)
 
+## Новые войны
+
+* [Как устроена война](novye-voyny/README.md)
+* [Коалиции и союзники](novye-voyny/koalicii.md)
+* [Армия и форпосты](novye-voyny/armiya.md)
+* [Оккупация](novye-voyny/okkupaciya.md)
+* [Мирная конференция](novye-voyny/konferenciya.md)
+* [Команды войны](novye-voyny/komandy.md)
+
 ## 🏭 Индустрия
 
 * [Что такое Индустрия](industry/README.md)
