@@ -13,6 +13,9 @@
 * [Строй города](vaip/stroi-goroda.md)
 * [Статусы городов](vaip/statusy-gorodov.md)
 * [Налоги](vaip/nalogi.md)
+* [Мир Земли](vaip/mir-zemli.md)
+* [Медные данжи](vaip/mednye-danzhi.md)
+* [Дуэли и рейтинг](vaip/dueli.md)
 
 ## Новые войны
 
