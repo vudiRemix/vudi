@@ -6,6 +6,11 @@
 * [Telegram-бот](telegram-bot.md)
 * [💡 Исправить Ресурс Пак](resource-pack.md)
 
+## Правила <a href="#rules" id="rules"></a>
+
+* [Майнкрафт](rules/minecraft.md)
+* [Дискорд](rules/discord.md)
+
 ## Вайп 11 декабря
 
 * [Что нового](vaip-11-dekabrya.md)
@@ -47,11 +52,6 @@
 * [Алковарение BreweryX](fun/breweryx.md)
 * [Как вставить картинку в карты (ImageFrame)](fun/imageframe.md)
 * [🕊️ Религии](fun/religion.md)
-
-## Правила <a href="#rules" id="rules"></a>
-
-* [Дискорд](rules/discord.md)
-* [Майнкрафт](rules/minecraft.md)
 
 ## Экономика
 
