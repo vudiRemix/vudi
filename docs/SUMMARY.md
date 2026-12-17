@@ -11,25 +11,43 @@
 * [Майнкрафт](rules/minecraft.md)
 * [Дискорд](rules/discord.md)
 
-## Вайп 11 декабря
+## <i class="fa-money-bills">:money-bills:</i> Экономика
 
-* [Что нового](vaip-11-dekabrya.md)
-* [Новые войны](vaip/novye-voyny.md)
-* [Строй города](vaip/stroi-goroda.md)
-* [Статусы городов](vaip/statusy-gorodov.md)
-* [Налоги](vaip/nalogi.md)
-* [Мир Земли](vaip/mir-zemli.md)
-* [Медные данжи](vaip/mednye-danzhi.md)
-* [Дуэли и рейтинг](vaip/dueli.md)
+* [💰 Заработок](ekonomika/zarabotok.md)
+* [🧰 Работа](ekonomika/jobs.md)
+* [ChestShop](ekonomika/chestshop.md)
+* [Ежедневные задания](ekonomika/ezhednevnye-zadaniya.md)
 
-## Новые войны
+## <i class="fa-face-grin-tears">:face-grin-tears:</i> Развлечение(кроме лекарств <a href="#fun" id="fun"></a>
 
-* [Как устроена война](novye-voyny/README.md)
-* [Коалиции и союзники](novye-voyny/koalicii.md)
-* [Армия и форпосты](novye-voyny/armiya.md)
-* [Оккупация](novye-voyny/okkupaciya.md)
-* [Мирная конференция](novye-voyny/konferenciya.md)
-* [Команды войны](novye-voyny/komandy.md)
+* [Алковарение BreweryX](fun/breweryx.md)
+* [Как вставить картинку в карты (ImageFrame)](fun/imageframe.md)
+* [🕊️ Религии](fun/religion.md)
+* [Медные данжи](fun/mednye-danzhi.md)
+* [Дуэли и рейтинг](fun/dueli.md)
+
+## Towny
+
+* [Статусы городов](towny/statusy-gorodov.md)
+* [🏰 Город](towny-1.md)
+* [⚒️ Форма правлений](form.md)
+* [Идеологии](ideology.md)
+* [Показатели и решения города](town-indicators.md)
+* [🏠 Квартиры](flat.md)
+* [Розыск и тюрьмы (t jail t outlaw)](outlawandjail.md)
+* [Марионетка и метрополия](puppet.md)
+* [Санкции](sanction.md)
+* [Нейтралитет](neutrality.md)
+* [Союзники Aliances](soyuzniki-aliances.md)
+* [Строй города](towny/stroi-goroda.md)
+* [Налоги](towny/nalogi.md)
+
+## Нация <a href="#nation" id="nation"></a>
+
+* [Манифест нации](nation/manifest.md)
+* [Национальные здания](nation/nbuilds.md)
+* [Экономика Нации](nation/economy.md)
+* [Национальные квесты](nation/quests.md)
 
 ## 🏭 Индустрия
 
@@ -47,39 +65,6 @@
 * [Инструменты](industry/instrumenty.md)
 * [Заводы на войне](industry/zahvat.md)
 
-## Развлечение(кроме лекарств <a href="#fun" id="fun"></a>
-
-* [Алковарение BreweryX](fun/breweryx.md)
-* [Как вставить картинку в карты (ImageFrame)](fun/imageframe.md)
-* [🕊️ Религии](fun/religion.md)
-
-## Экономика
-
-* [💰 Заработок](ekonomika/zarabotok.md)
-* [🧰 Работа](ekonomika/jobs.md)
-* [ChestShop](ekonomika/chestshop.md)
-* [Ежедневные задания](ekonomika/ezhednevnye-zadaniya.md)
-
-## Towny
-
-* [🏰 Город](towny-1.md)
-* [⚒️ Форма правлений](form.md)
-* [Идеологии](ideology.md)
-* [Показатели и решения города](town-indicators.md)
-* [🏠 Квартиры](flat.md)
-* [Розыск и тюрьмы (t jail t outlaw)](outlawandjail.md)
-* [Марионетка и метрополия](puppet.md)
-* [Санкции](sanction.md)
-* [Нейтралитет](neutrality.md)
-* [Союзники Aliances](soyuzniki-aliances.md)
-
-## Нация <a href="#nation" id="nation"></a>
-
-* [Манифест нации](nation/manifest.md)
-* [Национальные здания](nation/nbuilds.md)
-* [Экономика Нации](nation/economy.md)
-* [Национальные квесты](nation/quests.md)
-
 ## Военная механика
 
 * [Военная Доктрина](voennaya-mekhanika/doctrines.md)
@@ -90,6 +75,15 @@
 * [🔫 Оружия](voennaya-mekhanika/guns.md)
 * [🔫 Военная слава](voennaya-mekhanika/glory.md)
 * [🔫 Мировые чудеса](voennaya-mekhanika/wonders.md)
+
+## Новые войны
+
+* [Как устроена война](novye-voyny/README.md)
+* [Коалиции и союзники](novye-voyny/koalicii.md)
+* [Армия и форпосты](novye-voyny/armiya.md)
+* [Оккупация](novye-voyny/okkupaciya.md)
+* [Мирная конференция](novye-voyny/konferenciya.md)
+* [Команды войны](novye-voyny/komandy.md)
 
 ## 💊 ЛЕКАРСТВА
 
