@@ -8,6 +8,7 @@
 * [🗝️ Регистрация](registration.md)
 * [🔐 Безопасность аккаунта](bezopasnost-akkaunta.md)
 * [💡 Исправить ресурс-пак](resource-pack.md)
+* [Голосовой чат](golosovoi-chat.md)
 * [Telegram-бот](telegram-bot.md)
 
 ## Правила <a href="#rules" id="rules"></a>
