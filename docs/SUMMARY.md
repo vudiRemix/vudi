@@ -70,17 +70,18 @@
 
 ## 🏭 Индустрия
 
-* [Что такое Индустрия](industry/README.md)
+* [С чего начать](industry/s-chego-nachat.md)
+* [Личные станки](industry/lichnye-stanki.md)
+* [Что такое Индустрия и лицензии](industry/README.md)
 * [Энергия, нагрузка и аварии](industry/rabota-zavodov.md)
 * [Конвейеры и склад](industry/konveiery.md)
 * [Изучение и справочник](industry/izuchenie.md)
 * [Металлургия и сырьё](industry/metallurgiya.md)
+* [Электростанции, склад и вентиляция](industry/energiya-i-sklad.md)
 * [Нефть, химия и газы](industry/neft-i-himiya.md)
 * [Газы и цистерны](industry/gazy.md)
-* [Электростанции, склад и вентиляция](industry/energiya-i-sklad.md)
 * [Прочные блоки и вентиляция](industry/ukrepleniya.md)
 * [Военные заводы](industry/voennye-zavody.md)
-* [Личные станки](industry/lichnye-stanki.md)
 * [Инструменты](industry/instrumenty.md)
 * [Заводы на войне](industry/zahvat.md)
 

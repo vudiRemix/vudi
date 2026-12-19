@@ -33,7 +33,7 @@ IP `manulcraft.com`, версия 1.19 и выше (лучше 1.21.11), лиц�
 
 * [Строй города](../towny/stroi-goroda.md) и [что даёт каждая идеология](../ideology.md).
 * [Статусы городов](../towny/statusy-gorodov.md).
-* [Индустрия](../industry/README.md), если хочешь заводы.
+* [Индустрия](../industry/s-chego-nachat.md), если хочешь заводы.
 
 ## 5. Война, когда будешь готов
 
