@@ -87,6 +87,8 @@
 
 * [Медные данжи](fun/mednye-danzhi.md)
 * [Дуэли и рейтинг](fun/dueli.md)
+* [Перепей бота](fun/perepei.md)
+* [Печенька](fun/pechenka.md)
 * [🕊️ Религии](fun/religion.md)
 * [Алковарение BreweryX](fun/breweryx.md)
 * [Картинки на картах (ImageFrame)](fun/imageframe.md)
