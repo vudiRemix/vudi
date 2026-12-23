@@ -88,6 +88,7 @@
 ## <i class="fa-face-grin-tears">:face-grin-tears:</i> Развлечения <a href="#fun" id="fun"></a>
 
 * [Медные данжи](fun/mednye-danzhi.md)
+* [Скромник](fun/skromnik.md)
 * [Дуэли и рейтинг](fun/dueli.md)
 * [Перепей бота](fun/perepei.md)
 * [Печенька](fun/pechenka.md)
