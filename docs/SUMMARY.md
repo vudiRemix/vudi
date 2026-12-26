@@ -5,10 +5,15 @@
 ## Новичку
 
 * [С чего начать](nachalo/s-chego-nachat.md)
+* [Путь новичка](nachalo/put-novichka.md)
 * [🗝️ Регистрация](registration.md)
 * [🔐 Безопасность аккаунта](bezopasnost-akkaunta.md)
 * [💡 Исправить ресурс-пак](resource-pack.md)
+* [Телепорты, дома и карта](nachalo/teleporty-i-karta.md)
+* [Чат](nachalo/chat.md)
 * [Голосовой чат](golosovoi-chat.md)
+* [PvP и ограничения](nachalo/pvp-i-ogranicheniya.md)
+* [Все команды](nachalo/komandy.md)
 * [Telegram-бот](telegram-bot.md)
 
 ## Правила <a href="#rules" id="rules"></a>
@@ -19,6 +24,7 @@
 ## Город
 
 * [🏰 Город: создать или вступить](towny-1.md)
+* [Здания города](towny/zdaniya.md)
 * [Статусы городов](towny/statusy-gorodov.md)
 * [Показатели и решения города](town-indicators.md)
 * [Налоги](towny/nalogi.md)
@@ -65,8 +71,22 @@
 
 * [💰 Заработок](ekonomika/zarabotok.md)
 * [🧰 Работа](ekonomika/jobs.md)
+* [Скупщик](ekonomika/skupshchik.md)
+* [Аукцион](ekonomika/aukcion.md)
 * [ChestShop](ekonomika/chestshop.md)
 * [Ежедневные задания](ekonomika/ezhednevnye-zadaniya.md)
+* [Транспорт](ekonomika/transport.md)
+* [Крафты сервера](ekonomika/krafty.md)
+
+## Награды и донат
+
+* [Кейсы](ekonomika/keysy.md)
+* [Награды за время](ekonomika/nagrady-za-vremya.md)
+* [Мануль Пасс](ekonomika/manulpass.md)
+* [Ночной торговец](ekonomika/nochnoy-torgovec.md)
+* [Апгрейд предметов](ekonomika/apgreyd.md)
+* [ManulCoin](ekonomika/manulcoin.md)
+* [Привилегии](ekonomika/privilegii.md)
 
 ## 🏭 Индустрия
 
@@ -87,6 +107,8 @@
 
 ## <i class="fa-face-grin-tears">:face-grin-tears:</i> Развлечения <a href="#fun" id="fun"></a>
 
+* [Аирдропы](fun/airdropy.md)
+* [Мини-ивенты](fun/mini-iventy.md)
 * [Медные данжи](fun/mednye-danzhi.md)
 * [Скромник](fun/skromnik.md)
 * [Дуэли и рейтинг](fun/dueli.md)
@@ -94,6 +116,9 @@
 * [Печенька](fun/pechenka.md)
 * [🕊️ Религии](fun/religion.md)
 * [Алковарение BreweryX](fun/breweryx.md)
+* [Кастомизация](fun/kastomizaciya.md)
+* [Питомцы и дикий манул](fun/zoomagazin.md)
+* [Музыка](fun/muzyka.md)
 * [Картинки на картах (ImageFrame)](fun/imageframe.md)
 
 ## 💊 Лекарства

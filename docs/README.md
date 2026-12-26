@@ -1,26 +1,37 @@
 # 📝 Основная информация
 
-##
-
 <figure><img src=".gitbook/assets/photo_2026-06-30_22-06-05.jpg" alt=""><figcaption></figcaption></figure>
 
 ## 👑 Основная информация
 
 🎮 **IP** › `manulcraft.com` | **Версия** 1.19+ (Рекомендовано 1.21.11)
 
-**MANULCRAFT** — это военно-политический сервер на реальной карте Земли. Простым языком: ваша основная задача — основать поселение, развить его в могущественную нацию, выстроить экономику и занять свое место на мировой арене.
+**MANULCRAFT** — это военно-политический сервер на реальной карте Земли. Простым языком: ваша основная задача — создать город, развить его в могущественную нацию, выстроить экономику и занять свое место на мировой арене.
 
 На сервере реализованы уникальные механики, совмещающие детально проработанную систему дипломатии, глобальных войн, торговли и государственного управления.
 
 ⚠️ **Важное требование:** Сервер работает только на **Java Edition**. Для корректного отображения серверного ресурс-пака (оружие, предметы, интерфейс) OptiFine не нужен, пак работает на обычном клиенте.
+
+<figure><img src=".gitbook/assets/mech/spawn.jpg" alt="Спавн сервера"><figcaption>Спавн сервера</figcaption></figure>
+
+#### Куда смотреть на вики
+
+| Хочу | Страница |
+| --- | --- |
+| Понять, с чего начать | [С чего начать](nachalo/s-chego-nachat.md), [Путь новичка](nachalo/put-novichka.md) |
+| Найти команду | [Все команды](nachalo/komandy.md) |
+| Заработать | [Заработок](ekonomika/zarabotok.md), [Скупщик](ekonomika/skupshchik.md) |
+| Построить город | [Город](towny-1.md), [Здания города](towny/zdaniya.md) |
+| Воевать | [Войны](novye-voyny/README.md), [Оружие](voennaya-mekhanika/guns.md), [Дроны](voennaya-mekhanika/bpla-drony.md) |
+| Просто поиграть | [Мини-ивенты](fun/mini-iventy.md), [Аирдропы](fun/airdropy.md), [Дуэли](fun/dueli.md) |
 
 #### 🌐 Информационные ресурсы
 
 * 🛒 **Сайт и магазин** — [manulcraft.com](https://manulcraft.com)
 * 🎤 **Discord-сервер** — [ссылка](https://discord.gg/nKnRRZ3SY)
 * 📰 **ВКонтакте** — [vk.com/manulcraft](https://vk.com/manulcraft)
-* 📪 **Telegram-новостник** — [@manulcraft\_news](https://www.google.com/search?q=https://t.me/manulcraft_news)
-* 📱 **TikTok** — [@manulcraft](https://www.google.com/search?q=https://tiktok.com/%40manulcraft)
+* 📪 **Telegram-новостник** — [@manulcraft\_news](https://t.me/manulcraft_news)
+* 📱 **TikTok** — [@manulcraft](https://www.tiktok.com/@manulcraft)
 
 ***
 
