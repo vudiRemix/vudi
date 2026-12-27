@@ -8,6 +8,8 @@
 
 ***
 
+<figure><img src="../.gitbook/assets/mech/sx-raboty.png" alt="Шахтёр, лесоруб, фермер, рыбак, охотник"><figcaption></figcaption></figure>
+
 #### ⛏️ Шахтёр
 
 **Оплата за добытую руду.**

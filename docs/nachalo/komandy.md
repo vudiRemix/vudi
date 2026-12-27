@@ -6,6 +6,8 @@ icon: terminal
 
 Основные команды сервера в одном месте. Подробности на страницах по ссылкам.
 
+<figure><img src="../.gitbook/assets/mech/sx-komandy.png" alt="12 команд на первый день: /путь, /город, /jobs, /скупщик, /sethome, /home, /spawn, /rtp, /kit start, /map, /g, /tc"><figcaption></figcaption></figure>
+
 ## Первые шаги
 
 | Команда | Что делает |

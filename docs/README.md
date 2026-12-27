@@ -14,6 +14,8 @@
 
 <figure><img src=".gitbook/assets/mech/spawn.jpg" alt="Спавн сервера"><figcaption>Спавн сервера</figcaption></figure>
 
+<figure><img src=".gitbook/assets/mech/sx-pervyi-chas.png" alt="Первый час на сервере: регистрация, город, квартира, работа, скупщик, /путь"><figcaption></figcaption></figure>
+
 #### Куда смотреть на вики
 
 | Хочу | Страница |

@@ -24,3 +24,21 @@
 | **Клинок вампиров** | При ударе с шансом 45% лечит хозяина на 2 сердца. | `RFR / FSF / RFR`: R — Редстоуновая пыль, F — Маринованный паучий глаз, S — Железный меч |
 | **Бабушкина трость** | Отбрасывание V: вытолкнуть врага с чанка при захвате флагом. | ` L  /  S  /  S `: L — Кожа, S — Палка |
 | **Дедушкина трость** | Отбрасывание X: улетает за чанк с одного удара. | ` P  /  G  /  S `: P — Поршень, G — Бабушкина трость, S — Палка |
+
+## Крафты в картинках
+
+### Рюкзаки
+
+<figure><img src="../.gitbook/assets/mech/kr-ryukzaki.png" alt="Крафты рюкзаков"><figcaption></figcaption></figure>
+
+### Инструменты
+
+<figure><img src="../.gitbook/assets/mech/kr-instrumenty.png" alt="Крафты инструментов"><figcaption></figcaption></figure>
+
+### Костюм химзащиты
+
+<figure><img src="../.gitbook/assets/mech/kr-himzashchita.png" alt="Крафты костюма химзащиты"><figcaption></figcaption></figure>
+
+### Клинки и трости
+
+<figure><img src="../.gitbook/assets/mech/kr-klinki.png" alt="Крафты клинков и тростей"><figcaption></figcaption></figure>

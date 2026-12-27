@@ -8,6 +8,8 @@ icon: gavel
 
 <figure><img src="../.gitbook/assets/photo_2026-07-20_23-16-57.jpg" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/mech/sx-pravila.png" alt="Читы, гриф, оскорбления, продажа за рубли, больше трёх аккаунтов, дюп"><figcaption></figcaption></figure>
+
 ### I. Общее
 
 **1.1** Незнание правил не освобождает от ответственности.

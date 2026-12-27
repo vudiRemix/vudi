@@ -4,6 +4,8 @@ icon: shield-halved
 
 # Армия и форпосты
 
+<figure><img src="../.gitbook/assets/mech/sx-armiya.png" alt="Запас жизней, контрактник и форпост"><figcaption></figcaption></figure>
+
 ## Запас армии
 
 У каждой стороны есть запас жизней. Его видно в боссбаре во время боя: «запас 40:25».

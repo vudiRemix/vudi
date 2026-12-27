@@ -8,6 +8,8 @@ icon: treasure-chest
 
 #### Покупка и продажа
 
+<figure><img src="../.gitbook/assets/mech/sx-chestshop.png" alt="Правой кнопкой покупаешь, левой продаёшь"><figcaption></figcaption></figure>
+
 Процесс торговли через ChestShop простой:
 
 * **ПКМ (правая кнопка мыши)** — вы **покупаете** товар
@@ -18,6 +20,8 @@ icon: treasure-chest
 ***
 
 #### Как создать магазин
+
+<figure><img src="../.gitbook/assets/mech/sx-tablichka.png" alt="Табличка магазина: пустая строка, количество, цена, товар"><figcaption></figcaption></figure>
 
 1. Поставьте **сундук** и **табличку** на него в удобном месте.
 2. Заполните табличку по строкам:

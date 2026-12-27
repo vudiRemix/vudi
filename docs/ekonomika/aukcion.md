@@ -6,6 +6,8 @@ icon: gavel
 
 На аукционе игроки продают вещи друг другу. Продавцу не надо быть в сети.
 
+<figure><img src="../.gitbook/assets/mech/sx-aukcion.png" alt="Возьми вещь в руку, лот висит в /ah, деньги придут сами"><figcaption></figcaption></figure>
+
 ## Как продать
 
 1. Возьми предмет в руку.

@@ -8,6 +8,8 @@ icon: paper-plane
 
 ## Как подключить
 
+<figure><img src=".gitbook/assets/mech/sx-telegram.png" alt="Напиши /link tg, отправь код боту из чата, нажми Start у @manulcraftinfobot"><figcaption></figcaption></figure>
+
 1. На сервере введите `/link tg` — так Telegram привязывается к аккаунту через авторизацию.
 2. Откройте бота **@manulcraftinfobot** и нажмите **Start**.
 
