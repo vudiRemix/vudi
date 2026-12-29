@@ -12,6 +12,12 @@ icon: hammer
 
 <figure><img src="../.gitbook/assets/mech/krafty-kon.png" alt="Рецепты конской брони"><figcaption>Рецепты конской брони</figcaption></figure>
 
+## Петарды
+
+<figure><img src="../.gitbook/assets/mech/kr-petardy.png" alt="Рецепт пачки петард"><figcaption>Порох, бумага и нить в любом порядке</figcaption></figure>
+
+В пачке 4 петарды. Как их бросать: [Петарды](../fun/petardy.md).
+
 ## Что ещё крафтят на Manulcraft
 
 * Оружие и патроны: `/guns`, см. [Оружие](../voennaya-mekhanika/guns.md).

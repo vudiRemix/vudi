@@ -114,6 +114,7 @@
 * [Дуэли и рейтинг](fun/dueli.md)
 * [Перепей бота](fun/perepei.md)
 * [Печенька](fun/pechenka.md)
+* [Петарды](fun/petardy.md)
 * [🕊️ Религии](fun/religion.md)
 * [Алковарение BreweryX](fun/breweryx.md)
 * [Кастомизация](fun/kastomizaciya.md)
